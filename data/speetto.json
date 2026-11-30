@@ -1,6 +1,6 @@
 {
  "source": "https://www.dhlottery.co.kr/st/pblcnDsctn",
- "fetched_at": "2026-11-27T15:16:58.388Z",
+ "fetched_at": "2026-11-30T15:43:35.235Z",
  "games": {
   "SP1000": [
    {
@@ -55,7 +55,7 @@
     "game": "SP1000",
     "name": "스피또1000",
     "round": 110,
-    "status": "판매중",
+    "status": "판매종료",
     "shipRate": 92,
     "price": 1000,
     "rank1": {
@@ -225,7 +225,7 @@
     "game": "SP2000",
     "name": "스피또2000",
     "round": 69,
-    "status": "판매중",
+    "status": "판매종료",
     "shipRate": 99,
     "price": 2000,
     "rank1": {
