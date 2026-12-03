@@ -1,6 +1,6 @@
 {
  "source": "https://www.dhlottery.co.kr/st/pblcnDsctn",
- "fetched_at": "2026-11-30T15:43:35.235Z",
+ "fetched_at": "2026-12-03T05:15:19.118Z",
  "games": {
   "SP1000": [
    {
@@ -35,7 +35,7 @@
     "shipRate": 65,
     "price": 1000,
     "rank1": {
-     "left": 7,
+     "left": 6,
      "total": 11
     },
     "rank2": {
