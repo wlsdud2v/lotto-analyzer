@@ -1,8 +1,32 @@
 {
  "source": "https://www.dhlottery.co.kr/st/pblcnDsctn",
- "fetched_at": "2026-12-11T00:21:17.565Z",
+ "fetched_at": "2026-12-11T16:33:00.888Z",
  "games": {
   "SP1000": [
+   {
+    "game": "SP1000",
+    "name": "스피또1000",
+    "round": 114,
+    "status": "판매중",
+    "shipRate": 0,
+    "price": 1000,
+    "rank1": {
+     "left": 12,
+     "total": 12
+    },
+    "rank2": {
+     "left": 60,
+     "total": 60
+    },
+    "rank3": {
+     "left": 330000,
+     "total": 330000
+    },
+    "prize1": "5억원",
+    "saleEnd": "2027-04-30",
+    "payEnd": "2028-04-30",
+    "dataDate": "2026-12-11"
+   },
    {
     "game": "SP1000",
     "name": "스피또1000",
@@ -169,30 +193,6 @@
     "prize1": "5억원",
     "saleEnd": "2026-07-31",
     "payEnd": "2027-07-31",
-    "dataDate": "2026-12-11"
-   },
-   {
-    "game": "SP1000",
-    "name": "스피또1000",
-    "round": 105,
-    "status": "판매종료",
-    "shipRate": 99,
-    "price": 1000,
-    "rank1": {
-     "left": 0,
-     "total": 11
-    },
-    "rank2": {
-     "left": 2,
-     "total": 55
-    },
-    "rank3": {
-     "left": 15079,
-     "total": 302500
-    },
-    "prize1": "5억원",
-    "saleEnd": "2026-06-30",
-    "payEnd": "2027-06-30",
     "dataDate": "2026-12-11"
    }
   ],
