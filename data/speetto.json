@@ -1,6 +1,6 @@
 {
  "source": "https://www.dhlottery.co.kr/st/pblcnDsctn",
- "fetched_at": "2026-12-31T15:27:36.588Z",
+ "fetched_at": "2026-12-31T21:57:15.821Z",
  "games": {
   "SP1000": [
    {
@@ -8,24 +8,24 @@
     "name": "스피또1000",
     "round": 114,
     "status": "판매중",
-    "shipRate": 43,
+    "shipRate": 58,
     "price": 1000,
     "rank1": {
      "left": 10,
      "total": 12
     },
     "rank2": {
-     "left": 52,
+     "left": 43,
      "total": 60
     },
     "rank3": {
-     "left": 303857,
+     "left": 256631,
      "total": 330000
     },
     "prize1": "5억원",
     "saleEnd": "2027-04-30",
     "payEnd": "2028-04-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -43,13 +43,13 @@
      "total": 60
     },
     "rank3": {
-     "left": 316007,
+     "left": 315587,
      "total": 330000
     },
     "prize1": "5억원",
     "saleEnd": "2026-12-08",
     "payEnd": "2027-12-08",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -63,17 +63,17 @@
      "total": 11
     },
     "rank2": {
-     "left": 8,
+     "left": 5,
      "total": 55
     },
     "rank3": {
-     "left": 57969,
+     "left": 43021,
      "total": 302500
     },
     "prize1": "5억원",
     "saleEnd": "2026-12-31",
     "payEnd": "2027-12-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -91,13 +91,13 @@
      "total": 60
     },
     "rank3": {
-     "left": 47134,
+     "left": 45751,
      "total": 330000
     },
     "prize1": "5억원",
     "saleEnd": "2026-11-30",
     "payEnd": "2027-11-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -115,13 +115,13 @@
      "total": 60
     },
     "rank3": {
-     "left": 13656,
+     "left": 13001,
      "total": 330000
     },
     "prize1": "5억원",
     "saleEnd": "2026-10-31",
     "payEnd": "2027-10-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -139,13 +139,13 @@
      "total": 55
     },
     "rank3": {
-     "left": 10969,
+     "left": 10623,
      "total": 302500
     },
     "prize1": "5억원",
     "saleEnd": "2026-09-30",
     "payEnd": "2027-09-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -163,13 +163,13 @@
      "total": 60
     },
     "rank3": {
-     "left": 8783,
+     "left": 8544,
      "total": 330000
     },
     "prize1": "5억원",
     "saleEnd": "2026-08-31",
     "payEnd": "2027-08-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP1000",
@@ -187,16 +187,40 @@
      "total": 60
     },
     "rank3": {
-     "left": 7108,
+     "left": 6959,
      "total": 330000
     },
     "prize1": "5억원",
     "saleEnd": "2026-07-31",
     "payEnd": "2027-07-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    }
   ],
   "SP2000": [
+   {
+    "game": "SP2000",
+    "name": "스피또2000",
+    "round": 71,
+    "status": "판매중",
+    "shipRate": 14,
+    "price": 2000,
+    "rank1": {
+     "left": 8,
+     "total": 8
+    },
+    "rank2": {
+     "left": 24,
+     "total": 24
+    },
+    "rank3": {
+     "left": 200,
+     "total": 200
+    },
+    "prize1": "10억원",
+    "saleEnd": "2027-04-30",
+    "payEnd": "2028-04-30",
+    "dataDate": "2027-01-01"
+   },
    {
     "game": "SP2000",
     "name": "스피또2000",
@@ -213,13 +237,13 @@
      "total": 24
     },
     "rank3": {
-     "left": 73,
+     "left": 61,
      "total": 200
     },
     "prize1": "10억원",
     "saleEnd": "2026-12-31",
     "payEnd": "2027-12-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP2000",
@@ -237,13 +261,13 @@
      "total": 30
     },
     "rank3": {
-     "left": 16,
+     "left": 14,
      "total": 250
     },
     "prize1": "10억원",
     "saleEnd": "2026-11-30",
     "payEnd": "2027-11-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP2000",
@@ -267,7 +291,7 @@
     "prize1": "10억원",
     "saleEnd": "2026-09-30",
     "payEnd": "2027-09-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP2000",
@@ -291,7 +315,7 @@
     "prize1": "10억원",
     "saleEnd": "2026-08-31",
     "payEnd": "2027-08-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP2000",
@@ -309,13 +333,13 @@
      "total": 18
     },
     "rank3": {
-     "left": 48,
+     "left": 47,
      "total": 150
     },
     "prize1": "10억원",
     "saleEnd": "2026-06-30",
     "payEnd": "2027-06-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP2000",
@@ -339,7 +363,7 @@
     "prize1": "10억원",
     "saleEnd": "2026-04-30",
     "payEnd": "2027-04-30",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP2000",
@@ -363,34 +387,34 @@
     "prize1": "10억원",
     "saleEnd": "2025-12-31",
     "payEnd": "2026-12-31",
-    "dataDate": "2026-12-25"
-   },
-   {
-    "game": "SP2000",
-    "name": "스피또2000",
-    "round": 63,
-    "status": "판매종료",
-    "shipRate": 92,
-    "price": 2000,
-    "rank1": {
-     "left": 2,
-     "total": 8
-    },
-    "rank2": {
-     "left": 1,
-     "total": 24
-    },
-    "rank3": {
-     "left": 22,
-     "total": 200
-    },
-    "prize1": "10억원",
-    "saleEnd": "2025-11-30",
-    "payEnd": "2026-11-30",
-    "dataDate": "2026-12-04"
+    "dataDate": "2027-01-01"
    }
   ],
   "SP500": [
+   {
+    "game": "SP500",
+    "name": "스피또500",
+    "round": 50,
+    "status": "판매중",
+    "shipRate": 0,
+    "price": 500,
+    "rank1": {
+     "left": 6,
+     "total": 6
+    },
+    "rank2": {
+     "left": 120,
+     "total": 120
+    },
+    "rank3": {
+     "left": 360000,
+     "total": 360000
+    },
+    "prize1": "2억원",
+    "saleEnd": "2027-12-31",
+    "payEnd": "2028-12-31",
+    "dataDate": "2027-01-01"
+   },
    {
     "game": "SP500",
     "name": "스피또500",
@@ -403,17 +427,17 @@
      "total": 5
     },
     "rank2": {
-     "left": 41,
+     "left": 39,
      "total": 100
     },
     "rank3": {
-     "left": 129924,
+     "left": 126759,
      "total": 300000
     },
     "prize1": "2억원",
     "saleEnd": "2026-12-31",
     "payEnd": "2027-12-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    },
    {
     "game": "SP500",
@@ -431,13 +455,13 @@
      "total": 40
     },
     "rank3": {
-     "left": 45854,
+     "left": 45763,
      "total": 120000
     },
     "prize1": "2억원",
     "saleEnd": "2025-12-31",
     "payEnd": "2026-12-31",
-    "dataDate": "2026-12-25"
+    "dataDate": "2027-01-01"
    }
   ]
  }
